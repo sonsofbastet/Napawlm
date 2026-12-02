@@ -8,8 +8,8 @@ on:
     - cron: '0 10 * * *'
 
 concurrency:
-  # group: ${{ github.workflow }}-${{ github.ref }}
-  group: publish
+  group: ${{ github.workflow }}-${{ github.ref }}
+  # group: publish
   cancel-in-progress: true
 
 jobs:
